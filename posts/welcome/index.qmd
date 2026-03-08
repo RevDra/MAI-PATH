@@ -1,0 +1,13 @@
+---
+title: "Kiến trúc Transformer dưới góc nhìn toán học"
+date: "2026-03-08"
+categories: [Deep Learning, Architecture]
+---
+
+Chào mừng bạn đến với blog của tôi! Dưới đây là công thức Self-Attention kinh điển:
+
+$$
+\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+$$
+
+Hôm nay tôi sẽ phân tích tại sao $\sqrt{d_k}$ lại quan trọng...
